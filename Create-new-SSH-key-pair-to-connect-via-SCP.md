@@ -33,6 +33,10 @@ uncomment the line started with `AuthorizedKeysFile`
 ```bash
 AuthorizedKeysFile      .ssh/authorized_keys
 ```
+Restart
+```bash
+sudo service ssh restart
+```
 
 # 3. Disable password based login
 <span style="color:red">Warning:</span> Do not disable password until you add your user to sudoers file. Otherwise you will no longer get an access to machine
