@@ -35,7 +35,7 @@ AuthorizedKeysFile      .ssh/authorized_keys
 ```
 Restart
 ```bash
-sudo service ssh restart
+sudo service sshd restart
 ```
 
 # 3. Disable password based login
