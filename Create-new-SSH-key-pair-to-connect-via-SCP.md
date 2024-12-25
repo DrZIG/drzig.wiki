@@ -25,7 +25,16 @@ Copy content of `~/.ssh/server-public.key.pub` to ~/.ssh/authorized_keys on a re
 scp ~/.ssh/server-public.key.pub user@server.com:~/.ssh/authorized_keys
 ```
 
-# 2. Disable password based login
+# 2. Turn on authentication by key
+```bash
+sudo nano /etc/ssh/sshd_config
+```
+uncomment the line started with `AuthorizedKeysFile`
+```bash
+AuthorizedKeysFile      .ssh/authorized_keys
+```
+
+# 3. Disable password based login
 <span style="color:red">Warning:</span> Do not disable password until you add your user to sudoers file. Otherwise you will no longer get an access to machine
 ```bash
 sudo nano /etc/ssh/sshd_config
