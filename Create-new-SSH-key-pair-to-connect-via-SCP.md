@@ -1,7 +1,6 @@
 # 1. Generate ssh key pair
 In git bash on a local machine:
 ```bash
-ssh-keygen -t rsa
 ssh-keygen -t rsa -b 4096 -f ~/.ssh/server-public.key
 # Enter passphrase (empty for no passphrase): 
 # Enter same passphrase again: 
